@@ -47,3 +47,7 @@ Notre cliente veut rendre plus facile le suivi et le monitoring des différents 
 
 * développement en python
 * faire un diagnostic fiable et personnalisé en fonctions des différents services
+
+### Planification/Gestion du projet
+
+### Mvp
