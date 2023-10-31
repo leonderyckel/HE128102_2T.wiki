@@ -29,19 +29,25 @@ Notre cliente veut rendre plus facile le suivi et le monitoring des différents 
 
 -Dashboard sur un écran dédié :
 * Affichage en temps réel de l'état de disponibilité des services surveillés.
-* Possibilités d'avoir une notifications d'incidents.
-* Possibilité de rechercher et trier les services surveillés.
+* Notifications en cas de défaillance des services -->pourquoi pas créer une échelle d'importance des notifications pour ne recevoir que les plus critiques lors des week-end ou la nuit
+* Possibilité de rechercher et trier l'affichage des services surveillés.
+* Indicateurs de performances globales des sites.
 
 -Interface en ligne de commande (lors de l'investigation sur un site en particulier) :
 * Voir les ports ouvert sur le serveur.
 * temps de chargement
-* Tests personnalisés en fonction de chaque site.
-* Gestion des utilisateurs et des autorisations.
 
--Surveillance des services :
-* Notifications en cas de défaillance des services -->pourquoi pas créer une échelle d'importance des notifications pour ne recevoir que les plus critiques lors des week-end ou la nuit
-* 	Prise en charge de différents types de services (HTTP, FTP, SMTP, etc.).
-* 	Gestion des délais de réponse et des seuils d'alerte.
+-Surveillance et tests des Sites :
+* Vérification de la disponibilité ip avec des tests de connectivités
+* Examen de l'accessibilité TCP (serveur)
+* Prise en charge de différents types de services (HTTP, FTP, SMTP, etc.).
+* Obtention de l'adresse IP du site via le DNS Web
+* Confirmation que le site répond en HTTP par une page HTML
+* Validation de la stabilité des performances du site dans le temps.
+* Indicateurs des délais de réponse et des seuils d'alerte.
+* Accès à un historique des tests effectués sur chaque site ainsi qu'à un historique de performance.
+
+Les sites peuvent être évalués soit manuellement, soit automatiquement, et il doit être possible de définir la fréquence pour chaque test.
 
 ### Contraintes
 
@@ -50,4 +56,8 @@ Notre cliente veut rendre plus facile le suivi et le monitoring des différents 
 
 ### Planification/Gestion du projet
 
+
+
 ### Mvp
+
+Nous pourrions créer comme premier prototype une interface qui centralise tous les sites et vérifie simplement si ceux-ci sont joignable mais sans donner d'indicateurs précis. 
