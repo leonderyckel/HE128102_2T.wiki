@@ -56,6 +56,7 @@ Les sites peuvent être évalués soit manuellement, soit automatiquement, et il
 
 ### Planification/Gestion du projet
 
+Etant donné les compétences dans notre cliente dans le domaine nous pourrions prévoir des réunions assez fréquentes toutes les x semaines afin d'avoir son avis et travailler selon la méthode en spirale.
 
 
 ### Mvp
