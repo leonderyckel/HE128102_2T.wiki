@@ -22,13 +22,7 @@ l'outil sera seulement utilisé par notre cliente,une personne compétente dans 
 
 ### Objectifs
 
-L'outil de monitoring devra centraliser la surveillance des sites et remplir les objectifs suivants :
-* Surveiller en continu la disponibilité des services en ligne.
-* Si il ne fonctionne pas --> indicateurs de performance pour voir les problèmes et d'où ils viennent: code du site, serveur, connectivité ip?
-* Fournir une interface utilisateur Web (Dashboard) permettant de visualiser l'état des services en temps réel.
-* Offrir une interface en ligne de commande lors d'investigation sur un site en particulier.
-* Offrir une surveillances des services et des notifications en cas de défaillances de ceux-ci
-
+Notre cliente veut rendre plus facile le suivi et le monitoring des différents sites en centralisant ceux-ci à un seul endroit pour économiser du temps. De cette façon, elle peut se concentrer uniquement sur la création de sites web et augmenter sa base de clients potentiel.
 
 
 ### Fonctionnalités requises
