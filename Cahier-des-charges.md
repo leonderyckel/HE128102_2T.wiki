@@ -46,7 +46,7 @@ Notre cliente veut rendre plus facile le suivi et le monitoring des différents 
 * Confirmation que le site répond en HTTP par une page HTML
 * Validation de la stabilité des performances du site dans le temps.
 * Indicateurs des délais de réponse et de performance.
-* Accès à un historique des tests effectués sur chaque site ainsi qu'à un historique de performance.
+* Accès à un historique détaillé des tests effectués sur chaque site, y compris les résultats des tests précédents, les données de performance, les notifications générées, etc
 
 Les sites peuvent être évalués soit manuellement soit automatiquement, il doit être possible de définir la fréquence pour chaque test ainsi qu'investiguer sur un site en particulier.
 
