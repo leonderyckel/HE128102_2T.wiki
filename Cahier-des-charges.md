@@ -38,7 +38,7 @@ Notre cliente veut rendre plus facile le suivi et le monitoring des différents 
 * Voir les ports ouvert sur le serveur.
 * temps de chargement
 
--Surveillance et tests des Sites :
+-Surveillance et tests :
 * Vérification de la disponibilité ip avec des tests de connectivités
 * Examen de l'accessibilité TCP (serveur)
 * Prise en charge de différents types de services (HTTP, FTP, SMTP, etc.).
