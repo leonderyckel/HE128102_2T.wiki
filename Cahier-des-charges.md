@@ -9,7 +9,7 @@ La cliente, Géraldine Durant fait du développement web ainsi que de la mise en
 
 ### Présentation du projet
 
-Étant donné que chacun des sites de la cliente se trouvent sur des hébergeurs différents, la maintenance de ceux-ci lui prend beaucoup de temps car elle doit aller sur chaque hébergeur pour vérifier le bon fonctionnement de chaque site cela limite donc le développement qu'elle pourrait faire et sa base de client potentiel.
+Étant donné que chacun des sites de la cliente se trouvent sur des hébergeurs différents, la maintenance de ceux-ci lui prend beaucoup de temps car elle doit aller sur chaque hébergeur pour vérifier le bon fonctionnement de chaque site.
 
 Il faut donc développer un outil de monitoring afin de centraliser la surveillances des site et de pouvoir suivre le bon fonctionnement (ou non!) des services qu'elle propose à ses clients avec un Dashboard convivial qui afficherait la liste des sites ainsi que leurs état de fonctionnement (délai ,temps de chargement de la page ,etc) avec des indicateurs du type d'erreur en cas de problème. Il faudra aussi une interface en ligne de commande pour pouvoir investiguer sur un site en particulier. L'objectif principal est de fournir une solution de monitoring fiable et conviviale pour regrouper et gérer les  différents services.
 
@@ -40,15 +40,15 @@ Notre cliente veut rendre plus facile le suivi et le monitoring des différents 
 
 -Surveillance et tests :
 * Vérification de la disponibilité ip avec des tests de connectivités
-* Examen de l'accessibilité TCP (serveur)
+* Tests de connexion TCP (serveur)
 * Prise en charge de différents types de services (HTTP, FTP, SMTP, etc.).
 * Obtention de l'adresse IP du site via le DNS Web
 * Confirmation que le site répond en HTTP par une page HTML
 * Validation de la stabilité des performances du site dans le temps.
-* Indicateurs des délais de réponse et des seuils d'alerte.
+* Indicateurs des délais de réponse et de performance.
 * Accès à un historique des tests effectués sur chaque site ainsi qu'à un historique de performance.
 
-Les sites peuvent être évalués soit manuellement, soit automatiquement, et il doit être possible de définir la fréquence pour chaque test.
+Les sites peuvent être évalués soit manuellement soit automatiquement, il doit être possible de définir la fréquence pour chaque test ainsi qu'investiguer sur un site en particulier.
 
 ### Contraintes
 
