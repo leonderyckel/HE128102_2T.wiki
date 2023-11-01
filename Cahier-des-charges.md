@@ -13,7 +13,7 @@ La cliente, Géraldine Durant fait du développement web ainsi que de la mise en
 
 Il faut donc développer un outil de monitoring afin de centraliser la surveillances des site et de pouvoir suivre le bon fonctionnement (ou non!) des services qu'elle propose à ses clients avec un Dashboard convivial qui afficherait la liste des sites ainsi que leurs état de fonctionnement (délai ,temps de chargement de la page ,etc) avec des indicateurs du type d'erreur en cas de problème. Il faudra aussi une interface en ligne de commande pour pouvoir investiguer sur un site en particulier. L'objectif principal est de fournir une solution de monitoring fiable et conviviale pour regrouper et gérer les  différents services.
 
-Étant donné les compétences de la cliente, seul le développement sera nécessaire. Une fois le produit développé, la cliente pourra le prendre en charge elle-même la maintenance de celui-ci. Néanmoins, l'outil de monitoring devra donc être développé en python car c'est outil de travail principal.
+Étant donné les compétences de la cliente, seul le développement sera nécessaire. Une fois le produit développé, la cliente pourra prendre en charge elle-même la maintenance de celui-ci. Néanmoins, l'outil de monitoring devra donc être développé en python car c'est outil de travail principal.
 
 ### Cible
 
