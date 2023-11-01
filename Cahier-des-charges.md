@@ -33,7 +33,8 @@ Notre cliente veut rendre plus facile le suivi et le monitoring des différents 
 * Possibilité de rechercher et trier l'affichage des services surveillés.
 * Indicateurs de performances globales des sites.
 
--Interface en ligne de commande (lors de l'investigation sur un site en particulier) :
+-Interface en ligne de commande :
+* Pour l'investigation sur un site en particulier
 * Voir les ports ouvert sur le serveur.
 * temps de chargement
 
