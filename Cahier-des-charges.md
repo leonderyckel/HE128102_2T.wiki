@@ -61,4 +61,4 @@ Etant donné les compétences dans notre cliente dans le domaine nous pourrions 
 
 ### Mvp
 
-Nous pourrions créer comme premier prototype une interface qui centralise tous les sites et vérifie simplement si ceux-ci sont joignable mais sans donner d'indicateurs précis ou de tests plus approffondis. 
+Nous pourrions créer comme premier prototype une interface qui centralise tous les sites et vérifie simplement si ceux-ci sont joignable mais sans donner d'indicateurs précis ou de tests plus approfondis. 
